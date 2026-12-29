@@ -28,12 +28,12 @@ Requirements: Windows 10 or 11, 64-bit.
 
 ## Antivirus check
 
-Version 0.5.0 was checked on [VirusTotal](https://www.virustotal.com/gui/file/e753d89521136ee7b738eab4f7b21355c00dd04c6b3916490e9b75c3678fec0a): none of the 60 antivirus engines that gave a result found
+Version 0.6.0 was checked on [VirusTotal](https://www.virustotal.com/gui/file/edffe885c7277b3f4bfbca961f562f180f0023f749586fe2c465c5af0a5d001d): none of the 66 antivirus engines that gave a result found
 anything.
 
-<a href="https://www.virustotal.com/gui/file/e753d89521136ee7b738eab4f7b21355c00dd04c6b3916490e9b75c3678fec0a"><img src="images/virustotal-0.5.0.png" width="600" alt="VirusTotal report of version 0.5.0: no detection out of 60"></a>
+<a href="https://www.virustotal.com/gui/file/edffe885c7277b3f4bfbca961f562f180f0023f749586fe2c465c5af0a5d001d"><img src="images/virustotal-0.6.0.png" width="600" alt="VirusTotal report of version 0.6.0: no detection out of 66"></a>
 
-*The engines marked "Timeout" or "Unable to process file type" gave no result, so they are not counted.*
+*The engines marked "Unable to process file type" or with a dash gave no result, so they are not counted.*
 
 ## How to use it
 
@@ -53,22 +53,32 @@ anything.
 
 ### What you can do
 
-- **Profiles**: keep several crosshairs (one per game, for example) and go from one to the next with F9,
-  or give each one its own key (the key of the weapon in the game, for example).
+- **Profiles**: keep several crosshairs and go from one to the next with F9, or give each one its own key
+  (the key of the weapon in the game, for example).
+- **Profiles per game**: add your games on the **Profiles** page and choose which ones each profile goes with.
+  The crosshair then only shows in your games, and only the keys of their profiles work there. As long as
+  you add no game, it shows everywhere.
 - **Aiming crosshair**: each profile can show another crosshair while you aim: the same one made smaller
   (automatically), a separate one, or nothing at all. Choose the aiming key first.
 - **Hand-drawn crosshair**: the "Custom" shape lets you draw your crosshair pixel by pixel.
 - **Animated crosshair**: it turns, pulses, spreads or blinks, or plays the pictures you draw, all the time
   or with a key.
 - **Animated colours**: rainbow, a list of colours, or a colour inverted against the background.
-- **VALORANT codes**: import a VALORANT crosshair code, or copy the code of your own crosshair.
+- **VALORANT and Counter-Strike 2 codes**: import a crosshair code from either game, or copy the VALORANT code
+  of your own crosshair. The drawing of some CS2 styles is approximate.
+- **Pictures**: import a picture as a crosshair (it is reduced when it is too large), or save yours as a PNG
+  (one per picture, in a `.zip`, when it is animated).
+- **Share and back up**: save a profile, or the whole app, in a `.crosshair` file and import it on another PC.
+- **Undo and redo** with Ctrl+Z and Ctrl+Y, or the arrows at the top of the window.
 - **Preview on a game picture**: try the crosshair on a screenshot, including your own.
 - **Light or dark theme**, which follows Windows by default.
 - **English or French**: the **EN / FR** button at the top of the window changes the language.
 
 ![The Animation page: rotation, pulse, spread, blink or your own pictures](images/animation.png)
 
-![The Profiles page: a key for each profile, and VALORANT codes](images/profiles.png)
+![The Profiles page: the bar of games, with the games and the key of each profile](images/profiles.png)
+
+![The Import / Export page: codes, pictures and .crosshair files](images/import-export.png)
 
 ### Options
 
@@ -136,13 +146,13 @@ Configuration : Windows 10 ou 11, 64 bits.
 
 ### Vérification antivirus
 
-La version 0.5.0 a été vérifiée sur [VirusTotal](https://www.virustotal.com/gui/file/e753d89521136ee7b738eab4f7b21355c00dd04c6b3916490e9b75c3678fec0a) : aucun des 60 antivirus qui ont donné un résultat n'a
+La version 0.6.0 a été vérifiée sur [VirusTotal](https://www.virustotal.com/gui/file/edffe885c7277b3f4bfbca961f562f180f0023f749586fe2c465c5af0a5d001d) : aucun des 66 antivirus qui ont donné un résultat n'a
 trouvé quoi que ce soit.
 
-<a href="https://www.virustotal.com/gui/file/e753d89521136ee7b738eab4f7b21355c00dd04c6b3916490e9b75c3678fec0a"><img src="images/virustotal-0.5.0.png" width="600" alt="Rapport VirusTotal de la version 0.5.0 : aucune détection sur 60"></a>
+<a href="https://www.virustotal.com/gui/file/edffe885c7277b3f4bfbca961f562f180f0023f749586fe2c465c5af0a5d001d"><img src="images/virustotal-0.6.0.png" width="600" alt="Rapport VirusTotal de la version 0.6.0 : aucune détection sur 66"></a>
 
-*Les antivirus marqués « Timeout » (délai dépassé) ou « Unable to process file type » (type de fichier non pris en charge) n'ont
-pas donné de résultat : ils ne sont pas comptés.*
+*Les antivirus qui affichent « Unable to process file type » (type de fichier non pris en charge) ou un tiret n'ont pas donné
+de résultat : ils ne sont pas comptés.*
 
 ### Utilisation
 
@@ -164,15 +174,24 @@ pas donné de résultat : ils ne sont pas comptés.*
 
 #### Ce que vous pouvez faire
 
-- **Profils** : gardez plusieurs viseurs (un par jeu, par exemple) et passez de l'un à l'autre avec F9,
-  ou donnez à chacun sa touche (celle de l'arme dans le jeu, par exemple).
+- **Profils** : gardez plusieurs viseurs et passez de l'un à l'autre avec F9, ou donnez à chacun sa touche
+  (celle de l'arme dans le jeu, par exemple).
+- **Profils par jeu** : ajoutez vos jeux dans la page **Profils** et choisissez ceux de chaque profil. Le viseur
+  ne s'affiche alors que dans vos jeux, où seules les touches de leurs profils marchent. Tant que vous
+  n'ajoutez aucun jeu, il s'affiche partout.
 - **Viseur en visée** : chaque profil peut montrer un autre viseur pendant que vous visez : le même en
   plus petit (créé tout seul), un viseur à part, ou rien du tout. Choisissez d'abord la touche pour viser.
 - **Viseur dessiné à la main** : la forme « Perso » permet de dessiner votre viseur pixel par pixel.
 - **Viseur animé** : il tourne, pulse, s'écarte ou clignote, ou joue les images que vous dessinez, tout le
   temps ou avec une touche.
 - **Couleurs animées** : arc-en-ciel, liste de couleurs, ou couleur inversée selon le fond.
-- **Codes VALORANT** : importez un code de viseur VALORANT, ou copiez celui de votre viseur.
+- **Codes VALORANT et Counter-Strike 2** : importez un code de viseur de l'un de ces jeux, ou copiez le code
+  VALORANT de votre viseur. Le dessin de certains styles de CS2 est approximatif.
+- **Images** : importez une image comme viseur (elle est réduite si elle est trop grande), ou enregistrez le
+  vôtre en PNG (une par image, dans un `.zip`, s'il est animé).
+- **Partage et sauvegarde** : enregistrez un profil, ou toute l'application, dans un fichier `.crosshair` et
+  importez-le sur un autre PC.
+- **Annuler et rétablir** avec Ctrl+Z et Ctrl+Y, ou les flèches en haut de la fenêtre.
 - **Aperçu sur un fond de jeu** : testez le viseur sur une capture d'écran, y compris les vôtres.
 - **Thème clair ou sombre**, qui suit celui de Windows par défaut.
 - **Anglais ou français** : l'application est en anglais par défaut ; le bouton **EN / FR** en haut
