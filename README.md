@@ -26,6 +26,17 @@ The first time, Windows may show "Windows protected your PC", because the app is
 
 Requirements: Windows 10 or 11, 64-bit.
 
+## Antivirus check
+
+Version 0.4.0 was checked on [VirusTotal](https://www.virustotal.com/gui/file/0974711df379295fabe978e516a97dd1bc481db2db1c6b11e485331f529538dd): 62 of the 63 antivirus engines that gave a result found
+nothing.
+
+<a href="https://www.virustotal.com/gui/file/0974711df379295fabe978e516a97dd1bc481db2db1c6b11e485331f529538dd"><img src="images/virustotal-0.4.0.png" width="600" alt="VirusTotal report of version 0.4.0: 1 detection out of 63"></a>
+
+*Only Microsoft flags it, as "Wacatac.C!ml". The "ml" stands for machine learning: an automatic guess that
+the code looks like known malware, not a virus that was actually identified. We believe it is a false alarm.
+The app is new and not signed, and it is also written with the help of AI.*
+
 ## How to use it
 
 1. Run the app: the crosshair appears in the centre of the screen and the settings window opens.
@@ -120,6 +131,18 @@ l'application n'est pas signée. Cliquez sur **Informations complémentaires**, 
 **Exécuter quand même**.
 
 Configuration : Windows 10 ou 11, 64 bits.
+
+### Vérification antivirus
+
+La version 0.4.0 a été vérifiée sur [VirusTotal](https://www.virustotal.com/gui/file/0974711df379295fabe978e516a97dd1bc481db2db1c6b11e485331f529538dd) : 62 des 63 antivirus qui ont donné un résultat n'ont
+rien trouvé.
+
+<a href="https://www.virustotal.com/gui/file/0974711df379295fabe978e516a97dd1bc481db2db1c6b11e485331f529538dd"><img src="images/virustotal-0.4.0.png" width="600" alt="Rapport VirusTotal de la version 0.4.0 : 1 détection sur 63"></a>
+
+*Seul Microsoft la signale, sous le nom « Wacatac.C!ml ». Le « ml » veut dire machine learning (apprentissage automatique) : une
+estimation automatique, selon laquelle le code ressemble à celui d'un virus connu, et non un virus réellement
+identifié. Pour nous, c'est une fausse alerte. L'application est récente et n'est pas signée, et elle est aussi
+codée avec l'aide de l'IA.*
 
 ### Utilisation
 
