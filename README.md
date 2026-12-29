@@ -29,7 +29,8 @@ Configuration : Windows 10 ou 11, 64 bits.
 2. Choisissez la forme, la couleur, la taille, l'épaisseur, l'écart et le contour. Le viseur
    change en direct.
 3. Fermez la fenêtre : le viseur reste affiché. L'icône près de l'horloge permet de rouvrir les
-   réglages ou de quitter.
+   réglages ou de quitter. Double-cliquer à nouveau sur le fichier de l'application rouvre aussi
+   la fenêtre de réglages, au premier plan.
 
 ### Raccourcis
 
@@ -37,15 +38,22 @@ Configuration : Windows 10 ou 11, 64 bits.
 |---|---|
 | **F8** | Afficher / masquer le viseur |
 | **F9** | Passer au profil suivant |
+| Au choix, dans **Options** | Viser : affiche la variante en visée du profil |
+| Au choix, dans **Profils** | Afficher directement ce profil |
 
 ### Ce que vous pouvez faire
 
-- **Profils** : gardez plusieurs viseurs (un par jeu, par exemple) et passez de l'un à l'autre avec F9.
+- **Profils** : gardez plusieurs viseurs (un par jeu, par exemple) et passez de l'un à l'autre avec F9,
+  ou donnez à chacun sa touche (celle de l'arme dans le jeu, par exemple).
+- **Viseur en visée** : chaque profil peut montrer un autre viseur pendant que vous visez : le même en
+  plus petit (créé tout seul), un viseur à part, ou rien du tout. Choisissez d'abord la touche pour viser.
 - **Viseur dessiné à la main** : la forme « Perso » permet de dessiner votre viseur pixel par pixel.
 - **Couleurs animées** : arc-en-ciel, liste de couleurs, ou couleur inversée selon le fond.
 - **Codes VALORANT** : importez un code de viseur VALORANT, ou copiez celui de votre viseur.
 - **Aperçu sur un fond de jeu** : testez le viseur sur une capture d'écran, y compris les vôtres.
 - **Thème clair ou sombre**, qui suit celui de Windows par défaut.
+- **Anglais ou français** : l'application est en anglais par défaut ; le bouton **EN / FR** en haut
+  de la fenêtre change la langue, qui est gardée pour les prochains lancements.
 
 ### Menu Options
 
@@ -66,8 +74,12 @@ prévient une fois par une alerte sonore.
 ## Mises à jour
 
 Au démarrage, l'application regarde si une nouvelle version est publiée ici. Si c'est le cas, un
-bandeau apparaît dans la fenêtre : cliquez sur **Télécharger**, fermez l'application (clic droit
-sur l'icône près de l'horloge, puis **Quitter**) et remplacez l'ancien fichier par le nouveau.
+bandeau vert apparaît en haut de la fenêtre. Depuis la v0.1.3, cliquez sur **Mettre à jour et
+redémarrer** : l'application télécharge la nouvelle version, vérifie qu'elle est intacte, remplace
+le fichier au même endroit et redémarre. La version précédente est gardée en une seule copie de
+secours dans `%APPDATA%\CustomCrosshair\update`.
+Avec une version plus ancienne, cliquez sur **Télécharger**, quittez l'application et remplacez
+l'ancien fichier par le nouveau.
 Vos réglages sont conservés.
 
 ## Vos réglages
