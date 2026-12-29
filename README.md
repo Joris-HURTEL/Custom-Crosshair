@@ -28,14 +28,12 @@ Requirements: Windows 10 or 11, 64-bit.
 
 ## Antivirus check
 
-Version 0.4.0 was checked on [VirusTotal](https://www.virustotal.com/gui/file/0974711df379295fabe978e516a97dd1bc481db2db1c6b11e485331f529538dd): 62 of the 63 antivirus engines that gave a result found
-nothing.
+Version 0.5.0 was checked on [VirusTotal](https://www.virustotal.com/gui/file/e753d89521136ee7b738eab4f7b21355c00dd04c6b3916490e9b75c3678fec0a): none of the 60 antivirus engines that gave a result found
+anything.
 
-<a href="https://www.virustotal.com/gui/file/0974711df379295fabe978e516a97dd1bc481db2db1c6b11e485331f529538dd"><img src="images/virustotal-0.4.0.png" width="600" alt="VirusTotal report of version 0.4.0: 1 detection out of 63"></a>
+<a href="https://www.virustotal.com/gui/file/e753d89521136ee7b738eab4f7b21355c00dd04c6b3916490e9b75c3678fec0a"><img src="images/virustotal-0.5.0.png" width="600" alt="VirusTotal report of version 0.5.0: no detection out of 60"></a>
 
-*Only Microsoft flags it, as "Wacatac.C!ml". The "ml" stands for machine learning: an automatic guess that
-the code looks like known malware, not a virus that was actually identified. We believe it is a false alarm.
-The app is new and not signed, and it is also written with the help of AI.*
+*The engines marked "Timeout" or "Unable to process file type" gave no result, so they are not counted.*
 
 ## How to use it
 
@@ -60,11 +58,15 @@ The app is new and not signed, and it is also written with the help of AI.*
 - **Aiming crosshair**: each profile can show another crosshair while you aim: the same one made smaller
   (automatically), a separate one, or nothing at all. Choose the aiming key first.
 - **Hand-drawn crosshair**: the "Custom" shape lets you draw your crosshair pixel by pixel.
+- **Animated crosshair**: it turns, pulses, spreads or blinks, or plays the pictures you draw, all the time
+  or with a key.
 - **Animated colours**: rainbow, a list of colours, or a colour inverted against the background.
 - **VALORANT codes**: import a VALORANT crosshair code, or copy the code of your own crosshair.
 - **Preview on a game picture**: try the crosshair on a screenshot, including your own.
 - **Light or dark theme**, which follows Windows by default.
 - **English or French**: the **EN / FR** button at the top of the window changes the language.
+
+![The Animation page: rotation, pulse, spread, blink or your own pictures](images/animation.png)
 
 ![The Profiles page: a key for each profile, and VALORANT codes](images/profiles.png)
 
@@ -134,15 +136,13 @@ Configuration : Windows 10 ou 11, 64 bits.
 
 ### Vérification antivirus
 
-La version 0.4.0 a été vérifiée sur [VirusTotal](https://www.virustotal.com/gui/file/0974711df379295fabe978e516a97dd1bc481db2db1c6b11e485331f529538dd) : 62 des 63 antivirus qui ont donné un résultat n'ont
-rien trouvé.
+La version 0.5.0 a été vérifiée sur [VirusTotal](https://www.virustotal.com/gui/file/e753d89521136ee7b738eab4f7b21355c00dd04c6b3916490e9b75c3678fec0a) : aucun des 60 antivirus qui ont donné un résultat n'a
+trouvé quoi que ce soit.
 
-<a href="https://www.virustotal.com/gui/file/0974711df379295fabe978e516a97dd1bc481db2db1c6b11e485331f529538dd"><img src="images/virustotal-0.4.0.png" width="600" alt="Rapport VirusTotal de la version 0.4.0 : 1 détection sur 63"></a>
+<a href="https://www.virustotal.com/gui/file/e753d89521136ee7b738eab4f7b21355c00dd04c6b3916490e9b75c3678fec0a"><img src="images/virustotal-0.5.0.png" width="600" alt="Rapport VirusTotal de la version 0.5.0 : aucune détection sur 60"></a>
 
-*Seul Microsoft la signale, sous le nom « Wacatac.C!ml ». Le « ml » veut dire machine learning (apprentissage automatique) : une
-estimation automatique, selon laquelle le code ressemble à celui d'un virus connu, et non un virus réellement
-identifié. Pour nous, c'est une fausse alerte. L'application est récente et n'est pas signée, et elle est aussi
-codée avec l'aide de l'IA.*
+*Les antivirus marqués « Timeout » (délai dépassé) ou « Unable to process file type » (type de fichier non pris en charge) n'ont
+pas donné de résultat : ils ne sont pas comptés.*
 
 ### Utilisation
 
@@ -169,6 +169,8 @@ codée avec l'aide de l'IA.*
 - **Viseur en visée** : chaque profil peut montrer un autre viseur pendant que vous visez : le même en
   plus petit (créé tout seul), un viseur à part, ou rien du tout. Choisissez d'abord la touche pour viser.
 - **Viseur dessiné à la main** : la forme « Perso » permet de dessiner votre viseur pixel par pixel.
+- **Viseur animé** : il tourne, pulse, s'écarte ou clignote, ou joue les images que vous dessinez, tout le
+  temps ou avec une touche.
 - **Couleurs animées** : arc-en-ciel, liste de couleurs, ou couleur inversée selon le fond.
 - **Codes VALORANT** : importez un code de viseur VALORANT, ou copiez celui de votre viseur.
 - **Aperçu sur un fond de jeu** : testez le viseur sur une capture d'écran, y compris les vôtres.
